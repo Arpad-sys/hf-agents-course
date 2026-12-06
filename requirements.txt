@@ -1,7 +1,0 @@
-smolagents[openai]
-gradio
-python-dotenv
-llama-index-core
-llama-index-llms-google-genai
-langgraph
-langchain-google-genai
