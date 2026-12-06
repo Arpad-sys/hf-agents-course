@@ -92,8 +92,8 @@ rag_agent = CodeAgent(
 if __name__ == "__main__":
     print("--- Unit 3: Agentic RAG ágens indítása ---")
     question = (
-        "A belső szabályzatunk szerint milyen titkosítási típust kell használni SSH-hoz, "
-        "és milyen alapértelmezett bejövő irányelvet ír elő az UFW tűzfalra?"
+        "Hogyan kell szeparálni a vendég Wi-Fi-t a belső hálózattól, "
+        "és milyen eszközökkel kell védeni a képek metaadatait és az API-kulcsokat?"
     )
     answer = rag_agent.run(question)
     print("\nÁgens válasza a tudásbázis alapján:\n", answer)
