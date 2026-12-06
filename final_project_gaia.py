@@ -38,9 +38,20 @@ def solve_gaia_question(question: str) -> str:
     return str(gaia_agent.run(prompt)).strip()
 
 if __name__ == "__main__":
-    print("--- Unit 4: GAIA-stílusú ágens tesztelése ---")
-    sample_q = (
-        "Hány bit hosszú az Ed25519 nyilvános kulcs az OpenSSH-ban? "
-        "Csak a számot add meg."
-    )
-    print("Válasz:", solve_gaia_question(sample_q))
+    print("--- Unit 4: Több-feladatos GAIA-teszt futtatása ---")
+    test_questions = [
+        "Hány bit hosszú az Ed25519 nyilvános kulcs az OpenSSH-ban? Csak a számot add meg.",
+        (
+            "Egy /24-es IPv4 alhálózatban hány használható hosztcím van a hagyományos "
+            "hálózati és broadcast címek levonása után? Csak a számot add meg."
+        ),
+        (
+            "Ha egy 1 Gbps-os (1000 Mbps) száloptikás link elméleti maximális átvitele "
+            "125 MB/s (megabájt/másodperc), hány megabájt adat fér át rajta elméletileg "
+            "10 másodperc alatt? Csak a számot add meg."
+        ),
+    ]
+
+    for idx, q in enumerate(test_questions, start=1):
+        print(f"\n[Teszt {idx}] {q}")
+        print("Válasz:", solve_gaia_question(q))
