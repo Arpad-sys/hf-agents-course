@@ -6,7 +6,6 @@ Ez a repó a **Hugging Face AI Agents Course** (Unit 0–4) során megépített 
 - **GAIA Benchmark (Unit 4 Evaluation):** **35.0% (`7 / 20` helyes válasz)** – hivatalos ranglistán rögzítve (`Arpad-sys`)
 - **Hugging Face profil:** [huggingface.co/Arpad-sys](https://huggingface.co/Arpad-sys)
 - **Unit 4 GAIA Agent Space:** [huggingface.co/spaces/Arpad-sys/gaia-agent](https://huggingface.co/spaces/Arpad-sys/gaia-agent)
-- **Unit 1 First Agent Space:** [huggingface.co/spaces/Arpad-sys/First_agent_template](https://huggingface.co/spaces/Arpad-sys/First_agent_template)
 
 ## Főbb modulok és architektúra
 - **`final_project_gaia.py` & `submit_gaia.py`:** `smolagents` `CodeAgent` alapú autonóm ágens kétlépcsős, *rate-limit* (`429`/`503`) védett Wikipédia-lekérdezővel, DuckDuckGo webkeresővel (`ddgs`), valamint biztonságos fájlfeldolgozó modulokkal (`.py`, `.xlsx`, képelemzés és hangátírás).
