@@ -2,8 +2,8 @@
 
 Ez a repó a **Hugging Face AI Agents Course** (Unit 0–4) során megépített AI-ágens architektúrákat, eszközintegrációkat és a **GAIA benchmark** záróprojekt megoldását tartalmazza.
 
-## Eredmények és élő demók
-- **GAIA Benchmark (Unit 4 Evaluation):** **35.0% (`7 / 20` helyes válasz)** – hivatalos ranglistán rögzítve (`Arpad-sys`)
+## Eredmények
+- **Hugging Face first-network-agent  https://huggingface.co/spaces/Arpad-sys/first-network-agent
 - **Hugging Face profil:** [huggingface.co/Arpad-sys](https://huggingface.co/Arpad-sys)
 - **Unit 4 GAIA Agent Space (kódrepó):** [huggingface.co/spaces/Arpad-sys/gaia-agent](https://huggingface.co/spaces/Arpad-sys/gaia-agent)
 
